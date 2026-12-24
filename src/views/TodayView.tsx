@@ -15,7 +15,7 @@ import {
   Waves,
   Zap,
 } from 'lucide-react';
-import { HERO_IMAGE, resolveAssetUrl, WEEKLY_TEMPLATE } from '../data/defaultPlan';
+import { HERO_IMAGE, PLAN_VERSION, resolveAssetUrl, WEEKLY_TEMPLATE } from '../data/defaultPlan';
 import type { SwimLog, UserSettings, WorkoutSession, WorkoutTemplate } from '../types';
 import {
   formatDateShortPt,
@@ -94,7 +94,7 @@ export function TodayView({
               SwimLift
             </h1>
             <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400">
-              Pratique • {programWeek.step.week}
+              Pratique • {programWeek.step.week} • v{PLAN_VERSION}
             </p>
           </div>
         </div>
