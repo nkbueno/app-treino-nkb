@@ -217,7 +217,7 @@ Todos os 14 exercícios do plano base contam com um **Plano B biomecanicamente e
 | B3 | Remada Baixa com Triângulo | **Remada Máquina (com apoio no peito)** | `placas` | Puxada horizontal segura que evita roubar balançando o tronco. |
 | B4 | Afundo (Passada) com Halteres | **Subida no Banco / Step-Up** (ou Afundo sem peso) | `corporal` / `kg` | Mantém trabalho unilateral de perna e equilíbrio para pernada contínua. |
 | B5 | ⭐ Mesa Flexora | **Cadeira Flexora (sentado)** | `placas` | Foco direto nos isquiotibiais (posterior de coxa) sem depender da mesa deitada. |
-| B6 | ⭐ Elevação Pélvica | **Elevação Pélvica Unilateral** (ou Hip Thrust apoiado no banco) | `corporal` | Mesmo foco em glúteos e quadril alto na piscina. |
+| B6 | ⭐ Elevação Pélvica no Banco com Barra (Hip Thrust) | **Elevação Pélvica na Máquina (ou com Halter no Banco)** | `placas` | Mesmo foco em glúteos e quadril alto na piscina com ajuste rápido em máquina guiada. |
 | B7 | Abdominal na Máquina | **Abdominal Crunch na Polia Alta com Corda** | `placas` | Mesmo padrão de flexão de tronco com carga ajustável para força de core nas viradas. |
 
 ---
