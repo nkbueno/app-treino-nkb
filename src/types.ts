@@ -122,6 +122,7 @@ export interface UserSettings {
   vibrationEnabled: boolean;
   soundEnabled: boolean;
   programStartDate: string; // YYYY-MM-DD
+  planVersion?: string; // Tracks bundled default workout_plan.json updates
   videoOverrides: Record<string, string>; // key (exerciseId or exerciseId::planB) -> youtubeVideoId
 }
 

@@ -84,7 +84,7 @@ export function GuideView({
         return false;
       if (filter === 'inferiores' && !/quadríceps|glúteo|isquiotibiais|coxa|perna|leg|afundo|flexora|pélvica/.test(meta))
         return false;
-      if (filter === 'core' && !/core|abdômen|prancha|pallof|dead bug/.test(meta)) return false;
+      if (filter === 'core' && !/core|abdom|abdômen|prancha|pallof/.test(meta)) return false;
 
       if (!q) return true;
       return (

@@ -92,7 +92,7 @@ Sem sair da tela do treino, 4 micro-abas recolhíveis dentro do card:
   - **Carga:** controle `[−] valor [+]` + toque no número para digitar direto; unidade explícita no cabeçalho (`placas`, `kg/halter`, `kg total` ou `corporal`).
     - Ao ajustar a carga na **Série 1**, as séries ainda não concluídas abaixo acompanham automaticamente (poupa trabalho se o usuário subiu 1 placa hoje), mas cada série pode ser editada individualmente (ex.: drop ou ajuste na S3).
   - **Repetições:** controle `[−] reps [+]` pré-preenchido com a meta (ou resultado anterior).
-  - **Exercícios Unilaterais** (`Rotação Externa`, `Pallof Press`, `Afundo`, `Dead Bug`):
+  - **Exercícios Unilaterais** (`Rotação Externa`, `Pallof Press`, `Afundo`):
     - Mostra tag `Cada lado` + dois micro-indicadores clicáveis `[E]` e `[D]` na série para o usuário não perder a conta de qual lado já fez; marcar ambos (ou tocar no check `✓`) conclui a série.
   - **Exercícios por Tempo** (`Prancha Ventral — 30–45s`):
     - Em vez de apenas número, exibe botão **`⏱️ Iniciar`** na linha da série.
@@ -218,7 +218,7 @@ Todos os 14 exercícios do plano base contam com um **Plano B biomecanicamente e
 | B4 | Afundo (Passada) com Halteres | **Subida no Banco / Step-Up** (ou Afundo sem peso) | `corporal` / `kg` | Mantém trabalho unilateral de perna e equilíbrio para pernada contínua. |
 | B5 | ⭐ Mesa Flexora | **Cadeira Flexora (sentado)** | `placas` | Foco direto nos isquiotibiais (posterior de coxa) sem depender da mesa deitada. |
 | B6 | ⭐ Elevação Pélvica | **Elevação Pélvica Unilateral** (ou Hip Thrust apoiado no banco) | `corporal` | Mesmo foco em glúteos e quadril alto na piscina. |
-| B7 | Dead Bug (Inseto Morto) | **Bird-Dog (Perdigueiro em 4 apoios)** | `corporal` | Mesmo padrão de coordenação cruzada braço-perna com estabilidade lombar. |
+| B7 | Abdominal na Máquina | **Abdominal Crunch na Polia Alta com Corda** | `placas` | Mesmo padrão de flexão de tronco com carga ajustável para força de core nas viradas. |
 
 ---
 

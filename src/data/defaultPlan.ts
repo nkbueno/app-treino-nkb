@@ -8,6 +8,7 @@ import type {
 } from '../types';
 
 export const APP_NAME = rawPlan.appName;
+export const PLAN_VERSION = rawPlan.version;
 export const HERO_IMAGE = rawPlan.heroImage;
 export const GOLDEN_RULES = rawPlan.goldenRules as GoldenRule[];
 export const WEEKLY_TEMPLATE = rawPlan.weeklyTemplate as WeeklyTemplateDay[];

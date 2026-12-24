@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import { DEFAULT_WORKOUTS, normalizeLoadUnit } from '../data/defaultPlan';
+import { DEFAULT_WORKOUTS, normalizeLoadUnit, PLAN_VERSION } from '../data/defaultPlan';
 import type {
   BackupPayload,
   ExerciseDefinition,
@@ -37,6 +37,7 @@ export function createDefaultSettings(): UserSettings {
     vibrationEnabled: true,
     soundEnabled: true,
     programStartDate: getLocalDateKey(new Date()),
+    planVersion: PLAN_VERSION,
     videoOverrides: {},
   };
 }
@@ -58,6 +59,15 @@ export async function initializeDatabase(): Promise<void> {
   const existingSettings = await db.settings.get('singleton');
   if (!existingSettings) {
     await db.settings.put(createDefaultSettings());
+  } else if (existingSettings.planVersion !== PLAN_VERSION) {
+    // Auto-sync bundled default workouts when plan version advances (preserves custom workouts & all sessions/loads)
+    for (const defaultWorkout of DEFAULT_WORKOUTS) {
+      const current = await db.workouts.get(defaultWorkout.id);
+      if (!current || current.isDefault) {
+        await db.workouts.put(defaultWorkout);
+      }
+    }
+    await db.settings.put({ ...existingSettings, planVersion: PLAN_VERSION });
   }
 }
 
